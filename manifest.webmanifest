@@ -1,0 +1,14 @@
+{
+  "name": "Conversation Lab — 1,000-Hour Mastery",
+  "short_name": "Conversation Lab",
+  "description": "Daily deliberate practice for conversation, storytelling, humor, improvisation and social intelligence.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#101827",
+  "orientation": "portrait",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
